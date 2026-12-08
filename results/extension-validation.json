@@ -1,0 +1,245 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/runs/sealed-1/result.json": "8c98add990b8e218abe62733f8abec8468909e1d232f601235637419fa7ff014",
+  "results/runs/sealed-1/progress.jsonl": "c23c61afb62930724a87203ac46fc4e4f5238b98d234a638305099e7a7a8d940",
+  "results/extension-run.json": "28bd0846d68faa7d20aba282e3760bcb870f7b5a10d89073c28b815a1259efcd",
+  "results/receipts/sealed-1.json.gz": "534ed7c86d5d46e2639575805465a6123a9dafc668b9147a6a84bd8e150ae990"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "k is 332",
+   "ok": true,
+   "detail": "k=332"
+  },
+  {
+   "name": "n_random is 99",
+   "ok": true,
+   "detail": "n_random=99"
+  },
+  {
+   "name": "rng seed range is 1000 to 1098",
+   "ok": true,
+   "detail": "[1000, 1098]"
+  },
+  {
+   "name": "progress has 198 rows",
+   "ok": true,
+   "detail": "198 rows"
+  },
+  {
+   "name": "only rwr and rl labels",
+   "ok": true,
+   "detail": "['rl', 'rwr']"
+  },
+  {
+   "name": "rwr: rng seeds are exactly 1000 to 1098, no repeats",
+   "ok": true,
+   "detail": "99 rows, 99 distinct"
+  },
+  {
+   "name": "rwr: no development seed (0 to 4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rwr: random_medians equal progress rows in rng seed order",
+   "ok": true,
+   "detail": "0 positions differ"
+  },
+  {
+   "name": "rwr: every median PED within [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rwr: random mean of medians",
+   "ok": true,
+   "detail": "0.3195149071810777 vs 0.3195149071810777"
+  },
+  {
+   "name": "rwr: random SD of medians (n-1)",
+   "ok": true,
+   "detail": "0.015023002173579847 vs 0.015023002173579847"
+  },
+  {
+   "name": "rwr: delta = true median - random mean",
+   "ok": true,
+   "detail": "0.01982121262263764 vs 0.01982121262263764"
+  },
+  {
+   "name": "rwr: p_upper = (1 + count >= true) / 100",
+   "ok": true,
+   "detail": "7 of 99; 0.08 vs 0.08"
+  },
+  {
+   "name": "rwr: p_lower = (1 + count <= true) / 100",
+   "ok": true,
+   "detail": "92 of 99; 0.93 vs 0.93"
+  },
+  {
+   "name": "rwr: identity p_upper + p_lower = (2 + n + ties) / (n + 1)",
+   "ok": true,
+   "detail": "ties=0"
+  },
+  {
+   "name": "rwr: random mean seed neighbours",
+   "ok": true,
+   "detail": "5.434951928927833 vs 5.434951928927833"
+  },
+  {
+   "name": "rl: rng seeds are exactly 1000 to 1098, no repeats",
+   "ok": true,
+   "detail": "99 rows, 99 distinct"
+  },
+  {
+   "name": "rl: no development seed (0 to 4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rl: random_medians equal progress rows in rng seed order",
+   "ok": true,
+   "detail": "0 positions differ"
+  },
+  {
+   "name": "rl: every median PED within [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rl: random mean of medians",
+   "ok": true,
+   "detail": "0.1893983731099673 vs 0.18939837310996735"
+  },
+  {
+   "name": "rl: random SD of medians (n-1)",
+   "ok": true,
+   "detail": "0.010642887994981703 vs 0.010642887994981703"
+  },
+  {
+   "name": "rl: delta = true median - random mean",
+   "ok": true,
+   "detail": "0.05220403625036854 vs 0.052204036250368485"
+  },
+  {
+   "name": "rl: p_upper = (1 + count >= true) / 100",
+   "ok": true,
+   "detail": "0 of 99; 0.01 vs 0.01"
+  },
+  {
+   "name": "rl: p_lower = (1 + count <= true) / 100",
+   "ok": true,
+   "detail": "99 of 99; 1.0 vs 1.0"
+  },
+  {
+   "name": "rl: identity p_upper + p_lower = (2 + n + ties) / (n + 1)",
+   "ok": true,
+   "detail": "ties=0"
+  },
+  {
+   "name": "rl: random mean seed neighbours",
+   "ok": true,
+   "detail": "2.6525800170378484 vs 2.6525800170378484"
+  },
+  {
+   "name": "seed internal edges identical across algorithms (same seed sets)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "true seeds have more internal edges than random mean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint delta matches extension-run.json",
+   "ok": true,
+   "detail": "0.01982121262263764 vs 0.01982121262263764"
+  },
+  {
+   "name": "primary endpoint p_upper matches extension-run.json",
+   "ok": true,
+   "detail": "0.08 vs 0.08"
+  },
+  {
+   "name": "target_met agrees with the protocol target",
+   "ok": true,
+   "detail": "recomputed False, reported False"
+  },
+  {
+   "name": "tie reading agrees with the 0.02 equivalence margin",
+   "ok": true,
+   "detail": "|delta|=0.019821"
+  },
+  {
+   "name": "gzip receipt exists for the run",
+   "ok": true,
+   "detail": "results/receipts/sealed-1.json.gz"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: rwr random_medians reversed against rng seed order",
+   "rejected": true
+  },
+  {
+   "name": "reorder: two progress rows swap their median PED",
+   "rejected": true
+  },
+  {
+   "name": "score change: one rwr progress median raised by 1e-6",
+   "rejected": true
+  },
+  {
+   "name": "score change: true rwr median raised by 0.001",
+   "rejected": true
+  },
+  {
+   "name": "membership change: one rwr set replaced by development seed 3",
+   "rejected": true
+  },
+  {
+   "name": "membership change: last rl set dropped",
+   "rejected": true
+  },
+  {
+   "name": "label flip: first rwr row labelled rl",
+   "rejected": true
+  },
+  {
+   "name": "label flip: primary target_met set to true",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.01982121262263764,
+  "settings": {
+   "rwr": {
+    "true_median_ped": 0.33933611980371536,
+    "random_mean_of_medians": 0.3195149071810777,
+    "random_sd_of_medians": 0.015023002173579847,
+    "delta": 0.01982121262263764,
+    "p_upper": 0.08,
+    "p_lower": 0.93,
+    "random_medians_at_or_above_true": 7,
+    "random_mean_seed_neighbours": 5.434951928927833
+   },
+   "rl": {
+    "true_median_ped": 0.24160240936033583,
+    "random_mean_of_medians": 0.1893983731099673,
+    "random_sd_of_medians": 0.010642887994981703,
+    "delta": 0.05220403625036854,
+    "p_upper": 0.01,
+    "p_lower": 1.0,
+    "random_medians_at_or_above_true": 0,
+    "random_mean_seed_neighbours": 2.6525800170378484
+   }
+  }
+ },
+ "not_recomputed": [
+  "true_median_ped for each algorithm (not logged per set; taken from result.json)",
+  "per-set PED from the network (needs the sparse solves; covered by the clean rerun instead)"
+ ]
+}

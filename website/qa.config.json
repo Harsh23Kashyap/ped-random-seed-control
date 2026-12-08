@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["provenance-tracing-prefs"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "switch to RL", "actions": [{"click": "input[value=rl]"}], "expect": [{"text": ["#ledger h3", "RL, alpha 1.0, STRING"]}, {"text": ["#chart-caption", "RL, alpha 1.0"]}]},
+    {"name": "choose random set 1010", "actions": [{"select": ["#set-select", "10"]}], "expect": [{"text": ["#ledger h3", "RNG seed 1010"]}]},
+    {"name": "click a dot", "actions": [{"click": "circle.dot[data-i='3']"}], "expect": [{"text": ["#ledger h3", "RNG seed 1003"]}]},
+    {"name": "open methods", "actions": [{"click": "details:nth-of-type(4) summary"}], "expect": [{"visible": "details:nth-of-type(4) .detail-body"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"select": ["#set-select", "5"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

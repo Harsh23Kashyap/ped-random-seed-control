@@ -1,0 +1,198 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "For RWR at alpha 0.49 on STRING, the true-seed median PED of the top 332 predictions was 0.339 against a mean of 0.320 (SD 0.015) over 99 degree-matched random seed sets.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/runs/sealed-1/result.json#/settings/rwr/true_median_ped",
+    "results/runs/sealed-1/result.json#/settings/rwr/random_mean_of_medians",
+    "results/runs/sealed-1/result.json#/settings/rwr/random_sd_of_medians",
+    "PROTOCOL.md#Evaluation cohort"
+   ],
+   "display_values": [
+    "0.49",
+    "0.339",
+    "0.320",
+    "0.015",
+    "99",
+    "332"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The difference was 0.0198, under the 0.02 equivalence margin, and 7 of 99 random medians reached the true median (p_upper 0.08), so the sealed plan reads it as a tie and the hypothesis is not supported.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/runs/sealed-1/result.json#/settings/rwr/delta",
+    "results/runs/sealed-1/result.json#/settings/rwr/p_upper",
+    "results/extension-validation.json#/recomputed",
+    "PROTOCOL.md#Analysis plan"
+   ],
+   "display_values": [
+    "0.0198",
+    "0.02",
+    "7",
+    "99",
+    "0.08"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Because the difference sits 0.0002 below the margin, the run cannot separate the seed effect from the network at this alpha; it does not show the seeds have no effect.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/runs/sealed-1/result.json#/settings/rwr/delta",
+    "PROTOCOL.md#Analysis plan"
+   ],
+   "display_values": [
+    "0.0002"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "For RL at alpha 1.0, the true-seed median PED was 0.242 against a random mean of 0.189 (SD 0.011), a difference of 0.052, with 0 of 99 random medians at or above it (p_upper 0.01).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/runs/sealed-1/result.json#/settings/rl/true_median_ped",
+    "results/runs/sealed-1/result.json#/settings/rl/random_mean_of_medians",
+    "results/runs/sealed-1/result.json#/settings/rl/random_sd_of_medians",
+    "results/runs/sealed-1/result.json#/settings/rl/delta",
+    "results/runs/sealed-1/result.json#/settings/rl/p_upper"
+   ],
+   "display_values": [
+    "1.0",
+    "0.242",
+    "0.189",
+    "0.011",
+    "0.052",
+    "0",
+    "99",
+    "0.01"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The 326 true seeds share 373 edges among themselves against a random mean of 223.4, and each top prediction has 6.14 seed neighbours against 5.43 for RWR and 3.56 against 2.65 for RL.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/runs/sealed-1/result.json#/settings/rwr/mechanism",
+    "results/runs/sealed-1/result.json#/settings/rl/mechanism"
+   ],
+   "display_values": [
+    "326",
+    "373",
+    "223.4",
+    "6.14",
+    "5.43",
+    "3.56",
+    "2.65"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "On STRING (16,315 nodes, 246,086 edges) we reproduced the Fig. 2a ordering for 2 of 6 pairs: RWR median PED 0.339 vs NED 0.190 (p = 1.5e-21) and RL 0.242 vs 0.079 (p = 3.0e-63).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/baseline.json#/string",
+    "results/baseline/baseline.json#/pairs",
+    "BASELINE_FIDELITY.md#Verdict"
+   ],
+   "display_values": [
+    "16,315",
+    "246,086",
+    "2",
+    "6",
+    "0.339",
+    "0.190",
+    "1.5e-21",
+    "0.242",
+    "0.079",
+    "3.0e-63"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "PED was at least NED for 332 of 332 predictions in both pairs, which holds by construction.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/baseline.json#/pairs",
+    "BASELINE_FIDELITY.md#Verdict"
+   ],
+   "display_values": [
+    "332"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "50 of 4,614 rebuilt SIGNOR RWR columns matched the released matrix to a maximum absolute difference of 2.9e-15.",
+   "label": "released-output replay",
+   "evidence": [
+    "results/baseline/baseline.json#/signor_replay/max_abs_diff",
+    "results/baseline/baseline.json#/signor_replay/n_columns"
+   ],
+   "display_values": [
+    "50",
+    "4,614",
+    "2.9e-15"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separate validator recomputed the statistics from 198 logged rows, passed 34 of 34 checks and rejected 8 of 8 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "198",
+    "34",
+    "8"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun matched 1,014 of 1,014 values at a tolerance of 1e-9, with a maximum absolute difference of 0.0 in median PED.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/n_values_compared",
+    "results/rerun.json#/max_abs_diff_median_ped"
+   ],
+   "display_values": [
+    "1,014",
+    "1e-9",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "BioGRID-Phy and BioGRID-Y2H are not in the released inputs, so 4 of the 6 Fig. 2a pairs are unrun.",
+   "label": "unrun",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Ours",
+    "PROTOCOL.md#Unrun"
+   ],
+   "display_values": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "RL uses alpha 1.0, inside the paper's stated range of 0.94 to 1.33 but not the authors' value, and 326 of 333 listed seeds are in the largest connected component.",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md#Ours",
+    "results/baseline/baseline.json#/string"
+   ],
+   "display_values": [
+    "1.0",
+    "0.94",
+    "1.33",
+    "326",
+    "333"
+   ]
+  }
+ ]
+}

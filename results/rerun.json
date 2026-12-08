@@ -1,0 +1,32 @@
+{
+ "label": "clean rerun",
+ "environment": "existing locked venv environment/.venv (uv.lock, Python 3.12.13); no new environment build; bytecode off (python -B, PYTHONDONTWRITEBYTECODE=1), user site off (PYTHONNOUSERSITE=1); new run directory results/runs/rerun-1; same cached inputs.zip extraction",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 ./environment/.venv/bin/python -B ./scripts/launch.py rerun-1"
+ ],
+ "compared": [
+  "result.json: every leaf (k, n_random, rng_seeds, settings.rwr.*, settings.rl.*, including all 99 random_medians per algorithm and the mechanism counts)",
+  "progress.jsonl: alg, rng_seed, median_ped, mean_seed_neighbours for all rows"
+ ],
+ "n_values_compared": 1014,
+ "excluded_fields": [
+  "progress.jsonl t (wall-clock timestamp)",
+  "receipt timings"
+ ],
+ "tolerances": {
+  "floats": "1e-9 absolute (PROTOCOL.md Rerun tolerance)",
+  "integers and labels": "exact"
+ },
+ "max_abs_diff_median_ped": 0.0,
+ "rows": {
+  "sealed-1": 198,
+  "rerun-1": 198
+ },
+ "methods_rerun": [
+  "RWR alpha 0.49 true seeds and 99 degree-matched random sets",
+  "RL alpha 1.0 true seeds and 99 degree-matched random sets",
+  "mechanism counts for both"
+ ],
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,85 @@
+{
+ "paper": {
+  "title": "Provenance Tracing in Network Diffusion Algorithms",
+  "version": "PSB 2026 proceedings, DOI 10.1142/9789819824755_0055",
+  "url": "https://psb.stanford.edu/psb-online/proceedings/psb26/tasnina.pdf",
+  "pdf_sha256": "7b98821cd1b4e2c08edf8b5ebfde9cf852a0bc6df8bd4860a08f20234827b43a"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Methods (2.1, 2.2, 2.3, 2.3.1, 2.3.2, 2.3.3)",
+  "3 Datasets (3.1 to 3.6)",
+  "4 Results 4.1 (reproduced result)",
+  "4.2",
+  "4.3",
+  "5 Computational Setup and Runtime"
+ ],
+ "pages_total": 15,
+ "pages_read": 13,
+ "pages_skimmed": 2,
+ "figures_total": 4,
+ "figures_inspected": [
+  "Fig. 2 (page 9), rendered as an image at 110 dpi; the reproduced result",
+  "Fig. 1 (page 2), caption only",
+  "Fig. 3 (page 11), caption only",
+  "Fig. 4 (page 12), caption only"
+ ],
+ "code": {
+  "repo": "https://github.com/n-tasnina/provenance-tracing",
+  "commit": "50e7a9b5dce2ce9a20304252b6d48d2d6b81ab68",
+  "license": "GPL-3.0",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 40
+   },
+   {
+    "path": "run.sh",
+    "lines": 18
+   },
+   {
+    "path": "config-files/signor_s12.yaml",
+    "lines": 45
+   },
+   {
+    "path": "LICENSE",
+    "lines": 5
+   },
+   {
+    "path": "src/scripts/diffusion/effective_diffusion_node_path.py",
+    "lines": 50
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "pages 14 to 15",
+   "reason": "reference list, skimmed"
+  },
+  {
+   "path": "k-shortest-paths/",
+   "reason": "Java Eppstein code for Section 4.3 top paths, not the reproduced result"
+  },
+  {
+   "path": "src/graphspace/",
+   "reason": "visualisation posting, not needed"
+  },
+  {
+   "path": "src/scripts/betweenness/",
+   "reason": "Section 4.2 diffusion betweenness, not the reproduced result"
+  },
+  {
+   "path": "src/FastSinkSource/src/algorithms/",
+   "reason": "get_M and get_fluid_flow_matrix located by grep only; bodies to be read at the baseline stage"
+  }
+ ],
+ "open_questions": [
+  "The paper defines the RWR normalisation as W D^-1 (column stochastic), while PageRank_Matrix.get_M calls alg_utils._net_normalize(W, norm='full'); check whether 'full' means the same thing.",
+  "The code computes PED as sum over seeds of (R - M)[v, seeds] / sum of R[v, seeds]; confirm R equals the contribution matrix K so that this matches PED(v) = 1 - c(v) sum_u M_vu / s_v.",
+  "Balancing alpha values per network (RL 0.94 to 1.33, RWR 0.49) are not tabulated per network in the paper; they are recomputed by alg_parameter_selection.py.",
+  "Contents of the Zenodo inputs.zip, including whether STRING and BioGRID networks are already processed to the largest connected component.",
+  "Figure 2a medians other than RL STRING (0.2) are only readable from the box plots, not stated in text."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/launch.py sealed-1",
+ "started": "2026-12-02T07:42:54+0530",
+ "finished": "2026-12-02T07:45:00+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/runs/sealed-1/result.json",
+  "results/runs/sealed-1/progress.jsonl",
+  "results/receipts/sealed-1.json.gz"
+ ],
+ "receipts": 1,
+ "primary_endpoint": {
+  "setting": "rwr alpha 0.49 STRING",
+  "delta": 0.01982121262263764,
+  "p_upper": 0.08,
+  "target": "delta >= 0.02 and p_upper <= 0.05",
+  "target_met": false,
+  "protocol_reading": "absolute delta below the 0.02 equivalence margin: tie; hypothesis not supported"
+ }
+}

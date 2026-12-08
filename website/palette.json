@@ -1,0 +1,124 @@
+{
+ "pairs": [
+  {
+   "name": "ink on page",
+   "fg": "#1f1c18",
+   "bg": "#faf8f4",
+   "kind": "text"
+  },
+  {
+   "name": "secondary on page",
+   "fg": "#4d4740",
+   "bg": "#faf8f4",
+   "kind": "text"
+  },
+  {
+   "name": "muted on page",
+   "fg": "#635c54",
+   "bg": "#faf8f4",
+   "kind": "text"
+  },
+  {
+   "name": "ink on surface",
+   "fg": "#1f1c18",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "muted on surface",
+   "fg": "#635c54",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "link on page",
+   "fg": "#9a3818",
+   "bg": "#faf8f4",
+   "kind": "text"
+  },
+  {
+   "name": "link on surface",
+   "fg": "#9a3818",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "accent tick on surface",
+   "fg": "#e87048",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "random dot on surface",
+   "fg": "#7a736b",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "focus ring on page",
+   "fg": "#c4542c",
+   "bg": "#faf8f4",
+   "kind": "ui"
+  },
+  {
+   "name": "button text on ink",
+   "fg": "#ffffff",
+   "bg": "#1f1c18",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on page",
+   "fg": "#ece7df",
+   "bg": "#191714",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary on page",
+   "fg": "#c4bcb1",
+   "bg": "#191714",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on page",
+   "fg": "#a49b90",
+   "bg": "#191714",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on surface",
+   "fg": "#ece7df",
+   "bg": "#22201c",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on surface",
+   "fg": "#a49b90",
+   "bg": "#22201c",
+   "kind": "text"
+  },
+  {
+   "name": "dark link on page",
+   "fg": "#f0946e",
+   "bg": "#191714",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent tick on surface",
+   "fg": "#e87048",
+   "bg": "#22201c",
+   "kind": "ui"
+  },
+  {
+   "name": "dark random dot on surface",
+   "fg": "#8f877d",
+   "bg": "#22201c",
+   "kind": "ui"
+  },
+  {
+   "name": "dark button text on ink",
+   "fg": "#191714",
+   "bg": "#ece7df",
+   "kind": "text"
+  }
+ ]
+}

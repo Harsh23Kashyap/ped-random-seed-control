@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Provenance tracing: true seeds against random seeds</title>
+  <meta name="description" content="An independent check of how much of the median path-based effective diffusion on STRING comes from the SARS-CoV-2 seed set and how much from the network.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="masthead-title">Provenance tracing in network diffusion, an independent check</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="question">
+        <div class="lead-text">
+          <p class="source-line">Tasnina, Crovella, Kasif and Murali, Pacific Symposium on Biocomputing 2026</p>
+          <h1 id="question">Does the seed set or the network set the median PED?</h1>
+          <p class="intro">The paper traces where a diffusion score comes from. For each protein a diffusion algorithm ranks, it splits the score into the share that arrives over one edge from a seed and the share carried by longer paths, called path-based effective diffusion (PED). It then compares PED with a node-based measure (NED) for the top 332 predictions seeded from SARS-CoV-2 interacting proteins. We rebuilt that comparison on STRING, then asked how much of the median PED any degree-matched seed set would give.</p>
+
+          <h2>Paper result we rebuilt: STRING, RWR and RL</h2>
+          <p>On STRING (16,315 nodes, 246,086 edges) we reproduced the Fig.&nbsp;2a ordering for 2 of 6 pairs: RWR median PED 0.339 vs NED 0.190 (p = 1.5e-21) and RL 0.242 vs 0.079 (p = 3.0e-63).</p>
+
+          <h2>Our result: RWR at alpha 0.49 on STRING</h2>
+          <p>The true-seed median PED of the top 332 predictions was 0.339 against a mean of 0.320 (SD 0.015) over 99 degree-matched random seed sets. The difference was 0.0198, under our 0.02 margin, and 7 of 99 random medians reached the true median (p_upper 0.08). The sealed plan reads this as a tie: the hypothesis is not supported, and this run cannot separate the seeds from the network at this alpha.</p>
+
+          <h2>Our result: RL at alpha 1.0 on STRING</h2>
+          <p>The true-seed median PED was 0.242 against a random mean of 0.189 (SD 0.011), a difference of 0.052, with 0 of 99 random medians at or above it (p_upper 0.01). Under RL the seed set raises the median PED beyond what degree alone gives.</p>
+        </div>
+
+        <section class="bench" aria-labelledby="bench-title">
+          <h2 id="bench-title">Compare one random seed set with the true seeds</h2>
+          <fieldset class="alg-choice">
+            <legend>Algorithm on STRING</legend>
+            <label><input type="radio" name="alg" value="rwr" checked> RWR, alpha 0.49</label>
+            <label><input type="radio" name="alg" value="rl"> RL, alpha 1.0</label>
+          </fieldset>
+          <figure class="strip">
+            <div id="chart"></div>
+            <figcaption id="chart-caption"></figcaption>
+          </figure>
+          <div class="set-row">
+            <label for="set-select">Random seed set (RNG seed)</label>
+            <select id="set-select"></select>
+          </div>
+          <div id="ledger" class="ledger" aria-live="polite"></div>
+          <div class="actions">
+            <button id="export" type="button" class="primary">Download this comparison</button>
+            <button id="play" type="button">Step through sets</button>
+            <button id="pause" type="button" hidden>Pause</button>
+            <span id="playstate" class="playstate">stopped</span>
+          </div>
+        </section>
+      </section>
+
+      <section class="records" aria-label="Details">
+        <details>
+          <summary>How the application works</summary>
+          <div class="detail-body">
+            <p>Each dot is one of the 99 degree-matched random seed sets from our sealed run on STRING; its position is that set's median PED over its own top 332 predictions. The vermilion tick is the true SARS-CoV-2 seed set. Pick a set from the list or click its dot to see it beside the true seeds. The download is a JSON record of that comparison with the data hash and claim ids; tools/check_export.py checks it against data.json.</p>
+            <p>The browser computes nothing new: each random set's values are read from the validated run log.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Our extension: a random seed reference on STRING</summary>
+          <div class="detail-body">
+            <h3>Seed clustering on STRING, both algorithms</h3>
+            <p>The 326 true seeds share 373 edges among themselves against a random mean of 223.4, and each top prediction has 6.14 seed neighbours against 5.43 for RWR and 3.56 against 2.65 for RL. The true seeds are more clustered than degree alone predicts, in the same direction as the PED difference.</p>
+            <h3>Reading the RWR tie at alpha 0.49</h3>
+            <p>Because the difference sits 0.0002 below the margin, the run cannot separate the seed effect from the network at this alpha; it does not show the seeds have no effect.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Reproduction of the paper's Fig.&nbsp;2a</summary>
+          <div class="detail-body">
+            <h3>STRING, RWR at alpha 0.49 and RL at alpha 1.0</h3>
+            <p>PED was at least NED for 332 of 332 predictions in both pairs, which holds by construction, so the ordering shows the gap is not zero rather than that it is large.</p>
+            <h3>Released SIGNOR RWR matrix</h3>
+            <p>50 of 4,614 rebuilt SIGNOR RWR columns matched the released matrix to a maximum absolute difference of 2.9e-15.</p>
+            <h3>BioGRID networks</h3>
+            <p>BioGRID-Phy and BioGRID-Y2H are not in the released inputs, so 4 of the 6 Fig.&nbsp;2a pairs are unrun.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <div class="detail-body">
+            <p>Each random set draws 326 seeds so that every degree bin holds as many seeds as the true set. For every set we solve the diffusion once with a sparse factorisation and read PED for its top 332 non-seed predictions. The margin of 0.02 and the target were fixed before the run.</p>
+            <ul>
+              <li>STRING only, one alpha per algorithm. RL uses alpha 1.0, inside the paper's stated range of 0.94 to 1.33 but not the authors' value, and 326 of 333 listed seeds are in the largest connected component.</li>
+              <li>The margin of 0.02 is ours, and 99 random sets give a p-value step of 0.01.</li>
+              <li>Degree matching uses bins, so seeds within a bin can still differ in degree.</li>
+              <li>PED only; NED was not recomputed for random sets.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Evidence and checks on the extension run</summary>
+          <div class="detail-body">
+            <p>A separate validator recomputed the statistics from 198 logged rows, passed 34 of 34 checks and rejected 8 of 8 planted corruptions.</p>
+            <p>A clean rerun matched 1,014 of 1,014 values at a tolerance of 1e-9, with a maximum absolute difference of 0.0 in median PED.</p>
+            <p>Evidence labels: actual local execution, separately implemented local validation, clean rerun, released-output replay, unrun.</p>
+          </div>
+        </details>
+        <details>
+          <summary>All values for the selected algorithm</summary>
+          <div class="detail-body">
+            <div class="scroll-region" role="region" aria-label="Median PED of every random seed set" tabindex="0">
+              <table id="set-table"></table>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <div class="detail-body">
+            <ul>
+              <li>Paper: N. Tasnina, M. Crovella, S. Kasif, T. M. Murali, "Provenance Tracing in Network Diffusion Algorithms", Pacific Symposium on Biocomputing 2026. <a href="https://doi.org/10.1142/9789819824755_0055">Paper DOI record</a>. CC BY-NC 4.0.</li>
+              <li>Code: <a href="https://github.com/n-tasnina/provenance-tracing">the authors' repository</a>, GNU GPL v3. We read it to confirm the PED and NED definitions and wrote our own runner.</li>
+              <li>Data: <a href="https://doi.org/10.5281/zenodo.16423355">Zenodo inputs</a> released with the paper, GPL 3.0 or later.</li>
+              <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Provenance Tracing in Network Diffusion Algorithms"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

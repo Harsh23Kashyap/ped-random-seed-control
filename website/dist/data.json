@@ -1,0 +1,1141 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "For RWR at alpha 0.49 on STRING, the true-seed median PED of the top 332 predictions was 0.339 against a mean of 0.320 (SD 0.015) over 99 degree-matched random seed sets.",
+   "display_values": [
+    "0.49",
+    "0.339",
+    "0.320",
+    "0.015",
+    "99",
+    "332"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The difference was 0.0198, under the 0.02 equivalence margin, and 7 of 99 random medians reached the true median (p_upper 0.08), so the sealed plan reads it as a tie and the hypothesis is not supported.",
+   "display_values": [
+    "0.0198",
+    "0.02",
+    "7",
+    "99",
+    "0.08"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Because the difference sits 0.0002 below the margin, the run cannot separate the seed effect from the network at this alpha; it does not show the seeds have no effect.",
+   "display_values": [
+    "0.0002"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "For RL at alpha 1.0, the true-seed median PED was 0.242 against a random mean of 0.189 (SD 0.011), a difference of 0.052, with 0 of 99 random medians at or above it (p_upper 0.01).",
+   "display_values": [
+    "1.0",
+    "0.242",
+    "0.189",
+    "0.011",
+    "0.052",
+    "0",
+    "99",
+    "0.01"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The 326 true seeds share 373 edges among themselves against a random mean of 223.4, and each top prediction has 6.14 seed neighbours against 5.43 for RWR and 3.56 against 2.65 for RL.",
+   "display_values": [
+    "326",
+    "373",
+    "223.4",
+    "6.14",
+    "5.43",
+    "3.56",
+    "2.65"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "On STRING (16,315 nodes, 246,086 edges) we reproduced the Fig. 2a ordering for 2 of 6 pairs: RWR median PED 0.339 vs NED 0.190 (p = 1.5e-21) and RL 0.242 vs 0.079 (p = 3.0e-63).",
+   "display_values": [
+    "16,315",
+    "246,086",
+    "2",
+    "6",
+    "0.339",
+    "0.190",
+    "1.5e-21",
+    "0.242",
+    "0.079",
+    "3.0e-63"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "PED was at least NED for 332 of 332 predictions in both pairs, which holds by construction.",
+   "display_values": [
+    "332"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "50 of 4,614 rebuilt SIGNOR RWR columns matched the released matrix to a maximum absolute difference of 2.9e-15.",
+   "display_values": [
+    "50",
+    "4,614",
+    "2.9e-15"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separate validator recomputed the statistics from 198 logged rows, passed 34 of 34 checks and rejected 8 of 8 planted corruptions.",
+   "display_values": [
+    "198",
+    "34",
+    "8"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun matched 1,014 of 1,014 values at a tolerance of 1e-9, with a maximum absolute difference of 0.0 in median PED.",
+   "display_values": [
+    "1,014",
+    "1e-9",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "BioGRID-Phy and BioGRID-Y2H are not in the released inputs, so 4 of the 6 Fig. 2a pairs are unrun.",
+   "display_values": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "RL uses alpha 1.0, inside the paper's stated range of 0.94 to 1.33 but not the authors' value, and 326 of 333 listed seeds are in the largest connected component.",
+   "display_values": [
+    "1.0",
+    "0.94",
+    "1.33",
+    "326",
+    "333"
+   ]
+  }
+ ],
+ "settings": {
+  "rwr": {
+   "true_median_ped": 0.33933611980371536,
+   "random_mean_of_medians": 0.3195149071810777,
+   "true_mean_seed_neighbours": 6.13855421686747,
+   "random_mean_seed_neighbours": 5.434951928927833,
+   "sets": [
+    {
+     "rng_seed": 1000,
+     "median_ped": 0.32519547038560964,
+     "mean_seed_neighbours": 5.566265060240964
+    },
+    {
+     "rng_seed": 1001,
+     "median_ped": 0.3217642303257614,
+     "mean_seed_neighbours": 5.286144578313253
+    },
+    {
+     "rng_seed": 1002,
+     "median_ped": 0.34157338216900673,
+     "mean_seed_neighbours": 5.563253012048193
+    },
+    {
+     "rng_seed": 1003,
+     "median_ped": 0.2939564433008652,
+     "mean_seed_neighbours": 5.171686746987952
+    },
+    {
+     "rng_seed": 1004,
+     "median_ped": 0.33492336881192253,
+     "mean_seed_neighbours": 5.61144578313253
+    },
+    {
+     "rng_seed": 1005,
+     "median_ped": 0.28514147570746706,
+     "mean_seed_neighbours": 5.394578313253012
+    },
+    {
+     "rng_seed": 1006,
+     "median_ped": 0.31743224660985,
+     "mean_seed_neighbours": 5.174698795180723
+    },
+    {
+     "rng_seed": 1007,
+     "median_ped": 0.32590581816909686,
+     "mean_seed_neighbours": 5.400602409638554
+    },
+    {
+     "rng_seed": 1008,
+     "median_ped": 0.2986174370066423,
+     "mean_seed_neighbours": 5.496987951807229
+    },
+    {
+     "rng_seed": 1009,
+     "median_ped": 0.30927241696489866,
+     "mean_seed_neighbours": 5.171686746987952
+    },
+    {
+     "rng_seed": 1010,
+     "median_ped": 0.3118824109659176,
+     "mean_seed_neighbours": 5.575301204819277
+    },
+    {
+     "rng_seed": 1011,
+     "median_ped": 0.34042936641239796,
+     "mean_seed_neighbours": 5.77710843373494
+    },
+    {
+     "rng_seed": 1012,
+     "median_ped": 0.3458652786037449,
+     "mean_seed_neighbours": 6.743975903614458
+    },
+    {
+     "rng_seed": 1013,
+     "median_ped": 0.3320579136915943,
+     "mean_seed_neighbours": 5.216867469879518
+    },
+    {
+     "rng_seed": 1014,
+     "median_ped": 0.2972818031025819,
+     "mean_seed_neighbours": 4.966867469879518
+    },
+    {
+     "rng_seed": 1015,
+     "median_ped": 0.3245180642825903,
+     "mean_seed_neighbours": 5.626506024096385
+    },
+    {
+     "rng_seed": 1016,
+     "median_ped": 0.29577962601250024,
+     "mean_seed_neighbours": 5.4397590361445785
+    },
+    {
+     "rng_seed": 1017,
+     "median_ped": 0.32789938173212296,
+     "mean_seed_neighbours": 5.581325301204819
+    },
+    {
+     "rng_seed": 1018,
+     "median_ped": 0.3247154615520976,
+     "mean_seed_neighbours": 5.536144578313253
+    },
+    {
+     "rng_seed": 1019,
+     "median_ped": 0.29746700531607384,
+     "mean_seed_neighbours": 5.186746987951807
+    },
+    {
+     "rng_seed": 1020,
+     "median_ped": 0.3445395487851373,
+     "mean_seed_neighbours": 5.539156626506024
+    },
+    {
+     "rng_seed": 1021,
+     "median_ped": 0.33127961567549064,
+     "mean_seed_neighbours": 5.403614457831325
+    },
+    {
+     "rng_seed": 1022,
+     "median_ped": 0.2809319868963579,
+     "mean_seed_neighbours": 5.198795180722891
+    },
+    {
+     "rng_seed": 1023,
+     "median_ped": 0.32130158994918095,
+     "mean_seed_neighbours": 4.858433734939759
+    },
+    {
+     "rng_seed": 1024,
+     "median_ped": 0.32780979499358825,
+     "mean_seed_neighbours": 5.421686746987952
+    },
+    {
+     "rng_seed": 1025,
+     "median_ped": 0.30994039995600087,
+     "mean_seed_neighbours": 5.0120481927710845
+    },
+    {
+     "rng_seed": 1026,
+     "median_ped": 0.33106178643973283,
+     "mean_seed_neighbours": 5.891566265060241
+    },
+    {
+     "rng_seed": 1027,
+     "median_ped": 0.3142220129153742,
+     "mean_seed_neighbours": 4.882530120481928
+    },
+    {
+     "rng_seed": 1028,
+     "median_ped": 0.32801562607464757,
+     "mean_seed_neighbours": 6.3102409638554215
+    },
+    {
+     "rng_seed": 1029,
+     "median_ped": 0.3305216992045593,
+     "mean_seed_neighbours": 5.7379518072289155
+    },
+    {
+     "rng_seed": 1030,
+     "median_ped": 0.3288033692326843,
+     "mean_seed_neighbours": 5.228915662650603
+    },
+    {
+     "rng_seed": 1031,
+     "median_ped": 0.35307322772039335,
+     "mean_seed_neighbours": 5.27710843373494
+    },
+    {
+     "rng_seed": 1032,
+     "median_ped": 0.30703518266418794,
+     "mean_seed_neighbours": 5.6897590361445785
+    },
+    {
+     "rng_seed": 1033,
+     "median_ped": 0.2966701287022812,
+     "mean_seed_neighbours": 5.421686746987952
+    },
+    {
+     "rng_seed": 1034,
+     "median_ped": 0.3018087966993181,
+     "mean_seed_neighbours": 5.243975903614458
+    },
+    {
+     "rng_seed": 1035,
+     "median_ped": 0.3308956505075904,
+     "mean_seed_neighbours": 5.557228915662651
+    },
+    {
+     "rng_seed": 1036,
+     "median_ped": 0.3084468143370097,
+     "mean_seed_neighbours": 5.259036144578313
+    },
+    {
+     "rng_seed": 1037,
+     "median_ped": 0.32282055792525877,
+     "mean_seed_neighbours": 5.186746987951807
+    },
+    {
+     "rng_seed": 1038,
+     "median_ped": 0.3364135219173246,
+     "mean_seed_neighbours": 5.626506024096385
+    },
+    {
+     "rng_seed": 1039,
+     "median_ped": 0.33134413752079755,
+     "mean_seed_neighbours": 5.340361445783133
+    },
+    {
+     "rng_seed": 1040,
+     "median_ped": 0.3288339422890728,
+     "mean_seed_neighbours": 5.855421686746988
+    },
+    {
+     "rng_seed": 1041,
+     "median_ped": 0.32563979980260505,
+     "mean_seed_neighbours": 5.183734939759036
+    },
+    {
+     "rng_seed": 1042,
+     "median_ped": 0.32309172955373133,
+     "mean_seed_neighbours": 5.442771084337349
+    },
+    {
+     "rng_seed": 1043,
+     "median_ped": 0.32296813590271617,
+     "mean_seed_neighbours": 5.948795180722891
+    },
+    {
+     "rng_seed": 1044,
+     "median_ped": 0.3211379217925559,
+     "mean_seed_neighbours": 5.430722891566265
+    },
+    {
+     "rng_seed": 1045,
+     "median_ped": 0.33522934935337806,
+     "mean_seed_neighbours": 5.719879518072289
+    },
+    {
+     "rng_seed": 1046,
+     "median_ped": 0.3014811612583359,
+     "mean_seed_neighbours": 5.054216867469879
+    },
+    {
+     "rng_seed": 1047,
+     "median_ped": 0.3096711564284817,
+     "mean_seed_neighbours": 5.518072289156627
+    },
+    {
+     "rng_seed": 1048,
+     "median_ped": 0.3035227325975123,
+     "mean_seed_neighbours": 5.195783132530121
+    },
+    {
+     "rng_seed": 1049,
+     "median_ped": 0.3137319826624325,
+     "mean_seed_neighbours": 5.4156626506024095
+    },
+    {
+     "rng_seed": 1050,
+     "median_ped": 0.30219253473184887,
+     "mean_seed_neighbours": 5.659638554216867
+    },
+    {
+     "rng_seed": 1051,
+     "median_ped": 0.31516264933134014,
+     "mean_seed_neighbours": 5.623493975903615
+    },
+    {
+     "rng_seed": 1052,
+     "median_ped": 0.2898778291067215,
+     "mean_seed_neighbours": 5.180722891566265
+    },
+    {
+     "rng_seed": 1053,
+     "median_ped": 0.3265933937042325,
+     "mean_seed_neighbours": 5.256024096385542
+    },
+    {
+     "rng_seed": 1054,
+     "median_ped": 0.31260995310917455,
+     "mean_seed_neighbours": 5.623493975903615
+    },
+    {
+     "rng_seed": 1055,
+     "median_ped": 0.3374867811033951,
+     "mean_seed_neighbours": 5.596385542168675
+    },
+    {
+     "rng_seed": 1056,
+     "median_ped": 0.3196846342217881,
+     "mean_seed_neighbours": 5.75
+    },
+    {
+     "rng_seed": 1057,
+     "median_ped": 0.327704039264295,
+     "mean_seed_neighbours": 5.518072289156627
+    },
+    {
+     "rng_seed": 1058,
+     "median_ped": 0.3007159495660096,
+     "mean_seed_neighbours": 4.900602409638554
+    },
+    {
+     "rng_seed": 1059,
+     "median_ped": 0.32588427380123275,
+     "mean_seed_neighbours": 5.933734939759036
+    },
+    {
+     "rng_seed": 1060,
+     "median_ped": 0.31878935106418554,
+     "mean_seed_neighbours": 5.36144578313253
+    },
+    {
+     "rng_seed": 1061,
+     "median_ped": 0.33501373590401506,
+     "mean_seed_neighbours": 5.587349397590361
+    },
+    {
+     "rng_seed": 1062,
+     "median_ped": 0.33145723354955964,
+     "mean_seed_neighbours": 5.385542168674699
+    },
+    {
+     "rng_seed": 1063,
+     "median_ped": 0.3260166082890625,
+     "mean_seed_neighbours": 5.554216867469879
+    },
+    {
+     "rng_seed": 1064,
+     "median_ped": 0.3138281852461564,
+     "mean_seed_neighbours": 5.219879518072289
+    },
+    {
+     "rng_seed": 1065,
+     "median_ped": 0.32842164002827007,
+     "mean_seed_neighbours": 5.831325301204819
+    },
+    {
+     "rng_seed": 1066,
+     "median_ped": 0.32110467466438253,
+     "mean_seed_neighbours": 5.524096385542169
+    },
+    {
+     "rng_seed": 1067,
+     "median_ped": 0.32586290693823317,
+     "mean_seed_neighbours": 5.093373493975903
+    },
+    {
+     "rng_seed": 1068,
+     "median_ped": 0.30433804585716095,
+     "mean_seed_neighbours": 4.734939759036145
+    },
+    {
+     "rng_seed": 1069,
+     "median_ped": 0.34740487129407477,
+     "mean_seed_neighbours": 5.587349397590361
+    },
+    {
+     "rng_seed": 1070,
+     "median_ped": 0.3382650506363926,
+     "mean_seed_neighbours": 5.63855421686747
+    },
+    {
+     "rng_seed": 1071,
+     "median_ped": 0.2904358647597417,
+     "mean_seed_neighbours": 4.858433734939759
+    },
+    {
+     "rng_seed": 1072,
+     "median_ped": 0.32134002244110205,
+     "mean_seed_neighbours": 4.683734939759036
+    },
+    {
+     "rng_seed": 1073,
+     "median_ped": 0.32391246462165507,
+     "mean_seed_neighbours": 5.8102409638554215
+    },
+    {
+     "rng_seed": 1074,
+     "median_ped": 0.32842007058683337,
+     "mean_seed_neighbours": 5.798192771084337
+    },
+    {
+     "rng_seed": 1075,
+     "median_ped": 0.3158668848497797,
+     "mean_seed_neighbours": 5.412650602409639
+    },
+    {
+     "rng_seed": 1076,
+     "median_ped": 0.3122062104935764,
+     "mean_seed_neighbours": 5.725903614457831
+    },
+    {
+     "rng_seed": 1077,
+     "median_ped": 0.3334425094957059,
+     "mean_seed_neighbours": 5.469879518072289
+    },
+    {
+     "rng_seed": 1078,
+     "median_ped": 0.3118093654173832,
+     "mean_seed_neighbours": 5.340361445783133
+    },
+    {
+     "rng_seed": 1079,
+     "median_ped": 0.31516847835335904,
+     "mean_seed_neighbours": 5.5843373493975905
+    },
+    {
+     "rng_seed": 1080,
+     "median_ped": 0.3302321614627176,
+     "mean_seed_neighbours": 5.536144578313253
+    },
+    {
+     "rng_seed": 1081,
+     "median_ped": 0.3372553817202411,
+     "mean_seed_neighbours": 5.340361445783133
+    },
+    {
+     "rng_seed": 1082,
+     "median_ped": 0.32649875117807053,
+     "mean_seed_neighbours": 5.253012048192771
+    },
+    {
+     "rng_seed": 1083,
+     "median_ped": 0.293317016102063,
+     "mean_seed_neighbours": 5.1656626506024095
+    },
+    {
+     "rng_seed": 1084,
+     "median_ped": 0.32319451153408707,
+     "mean_seed_neighbours": 4.903614457831325
+    },
+    {
+     "rng_seed": 1085,
+     "median_ped": 0.3118169060377358,
+     "mean_seed_neighbours": 6.108433734939759
+    },
+    {
+     "rng_seed": 1086,
+     "median_ped": 0.3237755952428118,
+     "mean_seed_neighbours": 5.8343373493975905
+    },
+    {
+     "rng_seed": 1087,
+     "median_ped": 0.3040866111217837,
+     "mean_seed_neighbours": 5.786144578313253
+    },
+    {
+     "rng_seed": 1088,
+     "median_ped": 0.2980639253853788,
+     "mean_seed_neighbours": 4.786144578313253
+    },
+    {
+     "rng_seed": 1089,
+     "median_ped": 0.33920473455542083,
+     "mean_seed_neighbours": 5.503012048192771
+    },
+    {
+     "rng_seed": 1090,
+     "median_ped": 0.32539681341213605,
+     "mean_seed_neighbours": 5.021084337349397
+    },
+    {
+     "rng_seed": 1091,
+     "median_ped": 0.31259216639267356,
+     "mean_seed_neighbours": 5.445783132530121
+    },
+    {
+     "rng_seed": 1092,
+     "median_ped": 0.2929812837972819,
+     "mean_seed_neighbours": 5.054216867469879
+    },
+    {
+     "rng_seed": 1093,
+     "median_ped": 0.3406851407998062,
+     "mean_seed_neighbours": 6.039156626506024
+    },
+    {
+     "rng_seed": 1094,
+     "median_ped": 0.332063088766124,
+     "mean_seed_neighbours": 5.5
+    },
+    {
+     "rng_seed": 1095,
+     "median_ped": 0.31751295936795687,
+     "mean_seed_neighbours": 5.554216867469879
+    },
+    {
+     "rng_seed": 1096,
+     "median_ped": 0.31265644398004255,
+     "mean_seed_neighbours": 5.292168674698795
+    },
+    {
+     "rng_seed": 1097,
+     "median_ped": 0.32293763761438593,
+     "mean_seed_neighbours": 5.0843373493975905
+    },
+    {
+     "rng_seed": 1098,
+     "median_ped": 0.3127665091448319,
+     "mean_seed_neighbours": 5.268072289156627
+    }
+   ]
+  },
+  "rl": {
+   "true_median_ped": 0.24160240936033583,
+   "random_mean_of_medians": 0.18939837310996735,
+   "true_mean_seed_neighbours": 3.5602409638554215,
+   "random_mean_seed_neighbours": 2.6525800170378484,
+   "sets": [
+    {
+     "rng_seed": 1000,
+     "median_ped": 0.1944262975918053,
+     "mean_seed_neighbours": 3.0301204819277108
+    },
+    {
+     "rng_seed": 1001,
+     "median_ped": 0.1822206187409522,
+     "mean_seed_neighbours": 2.5
+    },
+    {
+     "rng_seed": 1002,
+     "median_ped": 0.16688588064306376,
+     "mean_seed_neighbours": 2.6234939759036147
+    },
+    {
+     "rng_seed": 1003,
+     "median_ped": 0.18666587158197145,
+     "mean_seed_neighbours": 2.3765060240963853
+    },
+    {
+     "rng_seed": 1004,
+     "median_ped": 0.19064119598943996,
+     "mean_seed_neighbours": 2.5120481927710845
+    },
+    {
+     "rng_seed": 1005,
+     "median_ped": 0.1739589324398369,
+     "mean_seed_neighbours": 2.4548192771084336
+    },
+    {
+     "rng_seed": 1006,
+     "median_ped": 0.18632510972802768,
+     "mean_seed_neighbours": 2.7319277108433737
+    },
+    {
+     "rng_seed": 1007,
+     "median_ped": 0.17795663593813704,
+     "mean_seed_neighbours": 2.4698795180722892
+    },
+    {
+     "rng_seed": 1008,
+     "median_ped": 0.19517997467139064,
+     "mean_seed_neighbours": 2.641566265060241
+    },
+    {
+     "rng_seed": 1009,
+     "median_ped": 0.1892093526197104,
+     "mean_seed_neighbours": 2.608433734939759
+    },
+    {
+     "rng_seed": 1010,
+     "median_ped": 0.18519473832585448,
+     "mean_seed_neighbours": 2.4096385542168677
+    },
+    {
+     "rng_seed": 1011,
+     "median_ped": 0.18989106746730794,
+     "mean_seed_neighbours": 2.63855421686747
+    },
+    {
+     "rng_seed": 1012,
+     "median_ped": 0.20239961091905156,
+     "mean_seed_neighbours": 3.8825301204819276
+    },
+    {
+     "rng_seed": 1013,
+     "median_ped": 0.19140661209254145,
+     "mean_seed_neighbours": 2.2740963855421685
+    },
+    {
+     "rng_seed": 1014,
+     "median_ped": 0.18479251876117853,
+     "mean_seed_neighbours": 2.4216867469879517
+    },
+    {
+     "rng_seed": 1015,
+     "median_ped": 0.19834817643323843,
+     "mean_seed_neighbours": 3.0632530120481927
+    },
+    {
+     "rng_seed": 1016,
+     "median_ped": 0.18008782773172566,
+     "mean_seed_neighbours": 2.5572289156626504
+    },
+    {
+     "rng_seed": 1017,
+     "median_ped": 0.19670329845946682,
+     "mean_seed_neighbours": 2.75
+    },
+    {
+     "rng_seed": 1018,
+     "median_ped": 0.17935466925759713,
+     "mean_seed_neighbours": 2.4006024096385543
+    },
+    {
+     "rng_seed": 1019,
+     "median_ped": 0.1898637100818496,
+     "mean_seed_neighbours": 2.6596385542168677
+    },
+    {
+     "rng_seed": 1020,
+     "median_ped": 0.16991671239277278,
+     "mean_seed_neighbours": 2.789156626506024
+    },
+    {
+     "rng_seed": 1021,
+     "median_ped": 0.1741707100454732,
+     "mean_seed_neighbours": 2.4939759036144578
+    },
+    {
+     "rng_seed": 1022,
+     "median_ped": 0.20065927071183481,
+     "mean_seed_neighbours": 2.927710843373494
+    },
+    {
+     "rng_seed": 1023,
+     "median_ped": 0.17103872530716863,
+     "mean_seed_neighbours": 2.3343373493975905
+    },
+    {
+     "rng_seed": 1024,
+     "median_ped": 0.1832978682322029,
+     "mean_seed_neighbours": 2.5843373493975905
+    },
+    {
+     "rng_seed": 1025,
+     "median_ped": 0.19970661213157742,
+     "mean_seed_neighbours": 2.4487951807228914
+    },
+    {
+     "rng_seed": 1026,
+     "median_ped": 0.1929955775102255,
+     "mean_seed_neighbours": 3.1927710843373496
+    },
+    {
+     "rng_seed": 1027,
+     "median_ped": 0.18508624694012937,
+     "mean_seed_neighbours": 2.4487951807228914
+    },
+    {
+     "rng_seed": 1028,
+     "median_ped": 0.21244612316802347,
+     "mean_seed_neighbours": 3.533132530120482
+    },
+    {
+     "rng_seed": 1029,
+     "median_ped": 0.17381711798204852,
+     "mean_seed_neighbours": 2.677710843373494
+    },
+    {
+     "rng_seed": 1030,
+     "median_ped": 0.18966329971189722,
+     "mean_seed_neighbours": 2.424698795180723
+    },
+    {
+     "rng_seed": 1031,
+     "median_ped": 0.17922521813459252,
+     "mean_seed_neighbours": 2.4548192771084336
+    },
+    {
+     "rng_seed": 1032,
+     "median_ped": 0.20399182939729799,
+     "mean_seed_neighbours": 2.5060240963855422
+    },
+    {
+     "rng_seed": 1033,
+     "median_ped": 0.1791847778926533,
+     "mean_seed_neighbours": 2.5301204819277108
+    },
+    {
+     "rng_seed": 1034,
+     "median_ped": 0.19405182586926034,
+     "mean_seed_neighbours": 2.6204819277108435
+    },
+    {
+     "rng_seed": 1035,
+     "median_ped": 0.1903065065957173,
+     "mean_seed_neighbours": 2.7349397590361444
+    },
+    {
+     "rng_seed": 1036,
+     "median_ped": 0.17635228598067576,
+     "mean_seed_neighbours": 2.86144578313253
+    },
+    {
+     "rng_seed": 1037,
+     "median_ped": 0.2049567366327789,
+     "mean_seed_neighbours": 2.533132530120482
+    },
+    {
+     "rng_seed": 1038,
+     "median_ped": 0.17199645822737808,
+     "mean_seed_neighbours": 2.355421686746988
+    },
+    {
+     "rng_seed": 1039,
+     "median_ped": 0.1690369326709142,
+     "mean_seed_neighbours": 2.4698795180722892
+    },
+    {
+     "rng_seed": 1040,
+     "median_ped": 0.1933518812234894,
+     "mean_seed_neighbours": 2.4156626506024095
+    },
+    {
+     "rng_seed": 1041,
+     "median_ped": 0.18278724620318693,
+     "mean_seed_neighbours": 2.4367469879518073
+    },
+    {
+     "rng_seed": 1042,
+     "median_ped": 0.20092540306027667,
+     "mean_seed_neighbours": 2.9457831325301207
+    },
+    {
+     "rng_seed": 1043,
+     "median_ped": 0.18481056323313483,
+     "mean_seed_neighbours": 3.2439759036144578
+    },
+    {
+     "rng_seed": 1044,
+     "median_ped": 0.19313165203283356,
+     "mean_seed_neighbours": 2.7590361445783134
+    },
+    {
+     "rng_seed": 1045,
+     "median_ped": 0.20271680782132623,
+     "mean_seed_neighbours": 2.9216867469879517
+    },
+    {
+     "rng_seed": 1046,
+     "median_ped": 0.1734654347994808,
+     "mean_seed_neighbours": 2.753012048192771
+    },
+    {
+     "rng_seed": 1047,
+     "median_ped": 0.20632896411340518,
+     "mean_seed_neighbours": 2.683734939759036
+    },
+    {
+     "rng_seed": 1048,
+     "median_ped": 0.1877677961939826,
+     "mean_seed_neighbours": 2.4879518072289155
+    },
+    {
+     "rng_seed": 1049,
+     "median_ped": 0.1784727831325459,
+     "mean_seed_neighbours": 2.427710843373494
+    },
+    {
+     "rng_seed": 1050,
+     "median_ped": 0.1899970871873497,
+     "mean_seed_neighbours": 2.7740963855421685
+    },
+    {
+     "rng_seed": 1051,
+     "median_ped": 0.20806917143842257,
+     "mean_seed_neighbours": 2.8765060240963853
+    },
+    {
+     "rng_seed": 1052,
+     "median_ped": 0.1819113693760217,
+     "mean_seed_neighbours": 2.4126506024096384
+    },
+    {
+     "rng_seed": 1053,
+     "median_ped": 0.18569625068076018,
+     "mean_seed_neighbours": 2.5783132530120483
+    },
+    {
+     "rng_seed": 1054,
+     "median_ped": 0.1819482983798132,
+     "mean_seed_neighbours": 2.8734939759036147
+    },
+    {
+     "rng_seed": 1055,
+     "median_ped": 0.18510878988940155,
+     "mean_seed_neighbours": 2.466867469879518
+    },
+    {
+     "rng_seed": 1056,
+     "median_ped": 0.1974335549391485,
+     "mean_seed_neighbours": 2.894578313253012
+    },
+    {
+     "rng_seed": 1057,
+     "median_ped": 0.20500750940365803,
+     "mean_seed_neighbours": 2.4518072289156625
+    },
+    {
+     "rng_seed": 1058,
+     "median_ped": 0.18030596387859266,
+     "mean_seed_neighbours": 2.466867469879518
+    },
+    {
+     "rng_seed": 1059,
+     "median_ped": 0.1728987731474464,
+     "mean_seed_neighbours": 2.6536144578313254
+    },
+    {
+     "rng_seed": 1060,
+     "median_ped": 0.18275124154525424,
+     "mean_seed_neighbours": 2.5843373493975905
+    },
+    {
+     "rng_seed": 1061,
+     "median_ped": 0.19678937429588184,
+     "mean_seed_neighbours": 2.5542168674698793
+    },
+    {
+     "rng_seed": 1062,
+     "median_ped": 0.18420053861185354,
+     "mean_seed_neighbours": 2.930722891566265
+    },
+    {
+     "rng_seed": 1063,
+     "median_ped": 0.20299968053122802,
+     "mean_seed_neighbours": 2.7349397590361444
+    },
+    {
+     "rng_seed": 1064,
+     "median_ped": 0.19388832005103418,
+     "mean_seed_neighbours": 2.2771084337349397
+    },
+    {
+     "rng_seed": 1065,
+     "median_ped": 0.20265142860682034,
+     "mean_seed_neighbours": 2.8343373493975905
+    },
+    {
+     "rng_seed": 1066,
+     "median_ped": 0.20359208745235602,
+     "mean_seed_neighbours": 2.427710843373494
+    },
+    {
+     "rng_seed": 1067,
+     "median_ped": 0.19233598771152233,
+     "mean_seed_neighbours": 2.9728915662650603
+    },
+    {
+     "rng_seed": 1068,
+     "median_ped": 0.17922276249445596,
+     "mean_seed_neighbours": 2.2228915662650603
+    },
+    {
+     "rng_seed": 1069,
+     "median_ped": 0.190710390537085,
+     "mean_seed_neighbours": 2.6867469879518073
+    },
+    {
+     "rng_seed": 1070,
+     "median_ped": 0.1758475727672565,
+     "mean_seed_neighbours": 2.9427710843373496
+    },
+    {
+     "rng_seed": 1071,
+     "median_ped": 0.18788964072341102,
+     "mean_seed_neighbours": 2.5481927710843375
+    },
+    {
+     "rng_seed": 1072,
+     "median_ped": 0.2015328392092307,
+     "mean_seed_neighbours": 2.319277108433735
+    },
+    {
+     "rng_seed": 1073,
+     "median_ped": 0.19478755374095058,
+     "mean_seed_neighbours": 2.710843373493976
+    },
+    {
+     "rng_seed": 1074,
+     "median_ped": 0.19982681462366492,
+     "mean_seed_neighbours": 2.8132530120481927
+    },
+    {
+     "rng_seed": 1075,
+     "median_ped": 0.1939270781909087,
+     "mean_seed_neighbours": 2.8795180722891565
+    },
+    {
+     "rng_seed": 1076,
+     "median_ped": 0.18790096190840816,
+     "mean_seed_neighbours": 2.6957831325301207
+    },
+    {
+     "rng_seed": 1077,
+     "median_ped": 0.1900252844277891,
+     "mean_seed_neighbours": 2.5210843373493974
+    },
+    {
+     "rng_seed": 1078,
+     "median_ped": 0.18363398223150684,
+     "mean_seed_neighbours": 2.7620481927710845
+    },
+    {
+     "rng_seed": 1079,
+     "median_ped": 0.19878435636733904,
+     "mean_seed_neighbours": 2.7801204819277108
+    },
+    {
+     "rng_seed": 1080,
+     "median_ped": 0.21269863701867509,
+     "mean_seed_neighbours": 2.6174698795180724
+    },
+    {
+     "rng_seed": 1081,
+     "median_ped": 0.1882287536531419,
+     "mean_seed_neighbours": 2.319277108433735
+    },
+    {
+     "rng_seed": 1082,
+     "median_ped": 0.18613222826903741,
+     "mean_seed_neighbours": 2.710843373493976
+    },
+    {
+     "rng_seed": 1083,
+     "median_ped": 0.189362964142673,
+     "mean_seed_neighbours": 2.4457831325301207
+    },
+    {
+     "rng_seed": 1084,
+     "median_ped": 0.18441150441925847,
+     "mean_seed_neighbours": 2.25
+    },
+    {
+     "rng_seed": 1085,
+     "median_ped": 0.1951027429948382,
+     "mean_seed_neighbours": 2.7319277108433737
+    },
+    {
+     "rng_seed": 1086,
+     "median_ped": 0.18560549392489,
+     "mean_seed_neighbours": 2.674698795180723
+    },
+    {
+     "rng_seed": 1087,
+     "median_ped": 0.19684965863234005,
+     "mean_seed_neighbours": 2.5903614457831323
+    },
+    {
+     "rng_seed": 1088,
+     "median_ped": 0.17011157486199002,
+     "mean_seed_neighbours": 2.3343373493975905
+    },
+    {
+     "rng_seed": 1089,
+     "median_ped": 0.17912338338923084,
+     "mean_seed_neighbours": 3.13855421686747
+    },
+    {
+     "rng_seed": 1090,
+     "median_ped": 0.19487113276645557,
+     "mean_seed_neighbours": 2.3313253012048194
+    },
+    {
+     "rng_seed": 1091,
+     "median_ped": 0.18575941695613069,
+     "mean_seed_neighbours": 2.4879518072289155
+    },
+    {
+     "rng_seed": 1092,
+     "median_ped": 0.191483320793359,
+     "mean_seed_neighbours": 2.352409638554217
+    },
+    {
+     "rng_seed": 1093,
+     "median_ped": 0.18676767676294975,
+     "mean_seed_neighbours": 3.424698795180723
+    },
+    {
+     "rng_seed": 1094,
+     "median_ped": 0.20923116782229118,
+     "mean_seed_neighbours": 3.147590361445783
+    },
+    {
+     "rng_seed": 1095,
+     "median_ped": 0.18631762000520774,
+     "mean_seed_neighbours": 2.8674698795180724
+    },
+    {
+     "rng_seed": 1096,
+     "median_ped": 0.21203099659657149,
+     "mean_seed_neighbours": 2.4728915662650603
+    },
+    {
+     "rng_seed": 1097,
+     "median_ped": 0.19827857973486757,
+     "mean_seed_neighbours": 2.466867469879518
+    },
+    {
+     "rng_seed": 1098,
+     "median_ped": 0.19922595397185294,
+     "mean_seed_neighbours": 2.5903614457831323
+    }
+   ]
+  }
+ },
+ "data_sha256": "077671fb2bca7deccd2553116845b319fdccbf96ed0ba98b1b2189196b53f003"
+}
